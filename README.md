@@ -5,7 +5,9 @@
 ## Что внутри
 - `bootstrap/install.sh` — базовая установка Hermes + системный gateway
 - `bootstrap/post-install-check.sh` — проверка здоровья после установки
+- `bootstrap/restore-obsidian.sh` — восстановление Obsidian-vault из backup
 - `templates/config.yaml` — безопасный базовый конфиг
+- `templates/.env.example` — шаблон env с `OBSIDIAN_VAULT_PATH`
 - `templates/AGENTS.md` — стиль работы «делай и проверяй»
 - `templates/USER.md` — пустой профиль пользователя
 - `templates/MEMORY.md` — пустая системная память
@@ -23,7 +25,13 @@ bash bootstrap/install.sh
 bash bootstrap/post-install-check.sh
 ```
 
+### Восстановление Obsidian-базы (как у твоего старого Hermes)
+```bash
+bash bootstrap/restore-obsidian.sh /absolute/path/to/openclaw_knowledge_YYYYMMDD_HHMMSS.tar.gz
+```
+
 После установки:
 1. Вставить токены в `~/.hermes/.env`
-2. Подключить платформы (`hermes gateway setup`)
-3. Перезапустить gateway
+2. Убедиться, что `OBSIDIAN_VAULT_PATH` указывает на нужный vault
+3. Подключить платформы (`hermes gateway setup`)
+4. Перезапустить gateway
