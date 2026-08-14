@@ -14,6 +14,13 @@
 - `templates/MEMORY.md` — пустая системная память
 - `scripts/hermes_stack_watchdog.py` — watchdog сервисов
 
+## Полный Hermes Mod Pack
+
+Актуальный переносимый пакет лежит в [`releases/`](releases/README.md):
+
+- `hermes-modpack-template_20260814_113854.tar.gz` — чистый архив с reusable skills, контрактом исполнения явных команд владельца, первичным опросом для `SOUL.md` нового бота и локальными цикличными backup-шаблонами.
+- SHA-256 и restore-порядок — в [`releases/README.md`](releases/README.md).
+
 ## Что НЕ хранится
 - sessions/
 - memories с клиентскими данными
